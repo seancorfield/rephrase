@@ -1,6 +1,7 @@
 # Change Log
 
 1.0.8 in progress
+* Add tests for `org.corfield.rephrase.nrepl/middleware`.
 * Update dev/test deps.
 
 1.0.7 -- 2026-09-29
