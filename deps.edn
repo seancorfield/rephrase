@@ -11,13 +11,13 @@
   ;; versions to test against:
   :1.10 {:override-deps {org.clojure/clojure {:mvn/version "1.10.3"}}}
   :1.11 {:override-deps {org.clojure/clojure {:mvn/version "1.11.4"}}}
-  :1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.6"}}}
+  :1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.7"}}}
   :1.13 {:override-deps {org.clojure/clojure {:mvn/version "1.13.0-alpha11"}}}
 
   :jolt
   {:extra-deps {jolt-lang/nrepl {:git/url "https://github.com/jolt-lang/nrepl"
                                  ;;:git/tag "v0.2.0" -- waiting for 0.2.1
-                                 :git/sha "53f9a76ae2aea6d522f797fe644fdbb9eaea6318"}
+                                 :git/sha "16e27dd1dac3a07c6220ba931f61199d0b425ba2"}
                 org.clojure/spec.alpha {:mvn/version "0.6.249"}}}
 
   :test
