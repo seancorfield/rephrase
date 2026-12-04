@@ -32,7 +32,7 @@
                           (expect false "Expected an exception to be thrown")
                           (catch Exception e (caught-fn e)))
                      (expect false "Unexpected op")))))
-               {:op "eval" :code "(+ 1 :one)"})))]
+               {:op "eval" :code "(let [x (keyword \"one\")] (+ 1 x))"})))]
       (expect (re-find #" - runtime error \(unexpected type\)\.\n$" output))
       (expect (re-find #"^Expected a number, but was given a keyword, at " output)))
     (let [output
@@ -46,7 +46,7 @@
                           (expect false "Expected an exception to be thrown")
                           (catch Exception e (caught-fn e)))
                      (expect false "Unexpected op")))))
-               {:op "eval" :code "(+ 1 :one)"})))]
+               {:op "eval" :code "(let [x (keyword \"one\")] (+ 1 x))"})))]
       (expect (re-find #" - runtime error \(unexpected type\)\.\n$" output))
       (expect (re-find #"^Expected a number, but was given a keyword, at " output))))
 
