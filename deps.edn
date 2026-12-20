@@ -17,7 +17,7 @@
   :jolt
   {:extra-deps {jolt-lang/nrepl {:git/url "https://github.com/jolt-lang/nrepl"
                                  ;;:git/tag "v0.2.0" -- waiting for 0.2.1
-                                 :git/sha "771198e1e41e26772a0de96e61b6606094ac340b"}
+                                 :git/sha "16e27dd1dac3a07c6220ba931f61199d0b425ba2"}
                 org.clojure/spec.alpha {:mvn/version "0.6.249"}}}
 
   :test
