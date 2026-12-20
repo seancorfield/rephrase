@@ -23,7 +23,7 @@ jobs:
         id: setup-jolt
         uses: jlt-commons/setup-jolt@v1
         with:
-          version: 'latest'
+          version: 'v0.8.34'
       - name: Cache All The Things
         uses: actions/cache@v6
         with:
